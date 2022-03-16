@@ -1,5 +1,5 @@
 # Ansible SSH
-> NOTE: Read **carefully** this page before using the role as it contains vital information on its usage, limitations and the potential problems that it can cause if not used properly and with the required attention. Especially read [this paragraph](https://github.com/alecello/ansible-ssh/wiki/_new#gotchas-and-known-problems).
+> NOTE: Read **carefully** this page before using the role as it contains vital information on its usage, limitations and the potential problems that it can cause if not used properly and with the required attention. Especially read [this paragraph](https://github.com/alecello/ansible-ssh/wiki#gotchas-and-known-problems).
 
 This is a fairly opinionated yet flexible role to securely deploy and configure an **OpenSSH** server on a server machine.  
 Features of this Ansible role include:
